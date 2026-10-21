@@ -1,5 +1,5 @@
 This page lists known bugs awaiting resolution.
-Also see Outstanding Improvements, which do not represent bugs but known improvements.
+Also see [Outstanding Improvements](https://github.com/ANNIEsoft/ToolAnalysis/wiki/Oustanding-Improvements), which do not represent bugs but known improvements.
 
 |      Added On     |  Resolved by PR# | Affected ToolChains | Affected Tools |  Description | 
 |-------------------|------------------|---------------------|----------------|--------------|
