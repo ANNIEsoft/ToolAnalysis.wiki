@@ -1,4 +1,4 @@
-This is a list of code quality improvements that aren't necessarily bugs, but have been highlighted during code review and are considered high priority for improving quality of the code-base. 
+This is a list of code quality improvements that aren't bugs, but have been highlighted during code review and are considered high priority for improving quality of the code-base. 
 For issues that could cause crashes or invalid output, please instead use [Known Bugs](https://github.com/ANNIEsoft/ToolAnalysis/wiki/Known-Bugs).
 
 |      Added On     |  Resolved by PR# | Affected ToolChains | Affected Tools |  Description | 
