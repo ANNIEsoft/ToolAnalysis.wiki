@@ -1,6 +1,4 @@
-Welcome to the ToolAnalysis wiki!
-
-Please look at the pages `Known Bugs` and `Outstanding Improvements` and fix if related to your work.
+Welcome to the ToolAnalysis wiki! Please look at the pages `Known Bugs` and `Outstanding Improvements` and fix if related to your work.
 
 |      Added On     |  Resolved by PR# | Affected ToolChains | Affected Tools |  Description | 
 |-------------------|------------------|---------------------|----------------|--------------|
