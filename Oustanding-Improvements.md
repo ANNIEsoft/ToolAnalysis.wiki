@@ -9,3 +9,4 @@ For issues that could cause crashes or invalid output, please instead use [Known
 | 2026-10-24 | | | EBSaver, LAPPDLoadStore | Many `cout`/`cerr` present. Convert to `Log(...)`. |
 | 2026-10-24 | | EventBuilderV2, BeamClusterAnalysis | PMTDataDecoder, EBPMT, EBSaver, FitRWMWaveform | RWM, BRF and BES handling is copied three times in each tool. Use one helper. |
 | 2026-10-24 | | Many | Many | Magic numbers used, update to use named constants. |
+| 2026-10-24 | | BeamClusterAnalysis | None | Remove `config.py` and `configLAPPD.py` from the mentioned ToolChain and update autoANNIE scripts. Such python scripts do not belong to ToolAnalysis. |
