@@ -4,6 +4,7 @@ For issues that could cause crashes or invalid output, please instead use [Known
 |      Added On     |  Resolved by PR# | Affected ToolChains | Affected Tools |  Description | 
 |-------------------|------------------|---------------------|----------------|--------------|
 |     2026-10-21    |                  |        All          |       Many     | Define Classes in DataModel directory to encapsulate groups of variables related to common features, providing features for resetting, populating and retreiving in ANNIEEvent, and setting variables attached to ROOT TTrees |
-|     2026-10-21    |                  |        ???          | Many | Remove, update, or explicitly remark Tools and ToolChains that are no longer supported and incompatible with current event-building. |
-|     2026-10-21    |                  | All          | LoadGeometry | Make Channel mapping run number dependent |
+|     2026-10-21    |                  | LAPPD ToolChains    | Many | Remove, update, or explicitly remark Tools and ToolChains that are no longer supported and incompatible with current (dual-ACDC) event-building. |
+|     2026-10-21    |                  | All          | PMTDataDecoder, LoadGeometry | The BRF/RWM/BES channels are hard-coded in `PMTDataDecoder` and are run-dependent. [AuxChannels.csv](https://github.com/ANNIEsoft/ToolAnalysis/blob/Application/configfiles/LoadGeometry/AuxChannels.csv) can't hold run-dependent mappings, so `LoadGeometry` needs to support several mapping files selected by run number. |
+| 2026-10-24 | | | EBSaver, LAPPDLoadStore | Many `cout`/`cerr` present. Convert to `Log(...)`. |
 
