@@ -1,5 +1,3 @@
-Welcome to the ToolAnalysis wiki! Please look at the pages `Known Bugs` and `Outstanding Improvements` and fix if related to your work.
+Welcome to the ToolAnalysis wiki! 
 
-|      Added On     | Affected ToolChains | Affected Tools |  Description | 
-|-------------------|---------------------|----------------|--------------|
-|     2026-10-24    |         Many        |       Many     | Outdated REAMEs. Please update. |
+Please look at the pages `Known Bugs` and `Outstanding Improvements` and fix if related to your work. Update README's in the process. Most of them are outdated now. 
