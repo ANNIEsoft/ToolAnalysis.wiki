@@ -1,5 +1,5 @@
 This page lists known bugs awaiting resolution.
-Also see [Outstanding Improvements](https://github.com/ANNIEsoft/ToolAnalysis/wiki/Oustanding-Improvements), which do not represent bugs but known improvements.
+Also see [Outstanding Improvements](https://github.com/ANNIEsoft/ToolAnalysis/wiki/Oustanding-Improvements), which do not represent bugs but high priority code quality improvements that will make development easier for everyone.
 
 `NOTE`: Andy's Claude flagged some [bugs](https://claude.ai/artifact/1cvtpBY5vJ8SK9fv121Wvj). High priority flags are looked at already and fixed. If interested, please look at medium and low priority flags as well. 
 
